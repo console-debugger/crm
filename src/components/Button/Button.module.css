@@ -1,0 +1,31 @@
+.primaryButton {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primaryButton:hover {
+    background-color: #e6e6e6;
+    font-size: 15px;
+}
+
+.anchorWrapper {
+    padding: 5px;
+}
+
+.linkClassName {
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.linkClassName:hover {
+    color: #e6e6e6;
+}

@@ -1,0 +1,1 @@
+export const CONSOLE_ENABLED = true//(process.env.NODE_ENV == 'development' && process.env.CONSOLE_ENABLED == 'true')
